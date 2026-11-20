@@ -144,10 +144,10 @@
                         <offset>(0.04, -0.07488256, 0.20)</offset>
                     </east>
                     <south>
-                        <offset>(0.12, -0.04927280, 0.33)</offset>
+                        <offset>(0.12, -0.04469963, 0.33)</offset>
                     </south>
                     <west>
-                        <offset>(-0.04, -0.04927280, 0.20)</offset>
+                        <offset>(-0.04, -0.04469963, 0.20)</offset>
                     </west>
                 </offHandHoldOffset>
             </li>
@@ -205,10 +205,10 @@
                         <offset>(0.04, -0.07488256, 0.20)</offset>
                     </east>
                     <south>
-                        <offset>(0.12, -0.04927280, 0.33)</offset>
+                        <offset>(0.12, -0.04469963, 0.33)</offset>
                     </south>
                     <west>
-                        <offset>(-0.04, -0.04927280, 0.20)</offset>
+                        <offset>(-0.04, -0.04469963, 0.20)</offset>
                     </west>
                 </offHandHoldOffset>
             </li>
